@@ -3,11 +3,11 @@
 int main() {
     int n;
 
-    printf("Enter number of elements in array: ");
+    printf("Enter number of elements: ");
     scanf("%d", &n);
 
     int arr[n];
-    printf("Enter %d integers for the array:\n", n);
+    printf("Enter %d integers:\n", n);
     for (int i = 0; i < n; i++) {
         scanf("%d", &arr[i]);
     }
