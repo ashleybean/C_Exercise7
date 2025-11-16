@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main() {
+    int n, pos, value;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    int arr[100]; // fixed max size
+    printf("Enter %d integers:\n", n);
+    for (int i = 0; i < n; i++) scanf("%d", &arr[i]);
+
+    printf("Enter position to insert (1-%d): ", n + 1);
+    scanf("%d", &pos);
+    printf("Enter value to insert: ");
+    scanf("%d", &value);
+
+    for (int i = n; i >= pos; i--) {
+        arr[i] = arr[i - 1];
+    }
+    arr[pos - 1] = value;
+    n++;
+
+    printf("Array after insertion: ");
+    for (int i = 0; i < n; i++) printf("%d ", arr[i]);
+    printf("\n");
+
+    return 0;
+}
